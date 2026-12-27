@@ -1,17 +1,17 @@
 class LineCli < Formula
   desc "Unofficial LINE client for personal accounts"
   homepage "https://github.com/kongesque/line-cli"
-  version "0.9.0"
+  version "0.9.1"
   license "MIT"
 
   on_arm do
-    url "https://github.com/kongesque/line-cli/releases/download/v0.9.0/line-darwin-arm64.tar.gz"
-    sha256 "c6fe02970f95287e62ac3cdc6fa8d18159b427d2cb1471566654fea7c255b326"
+    url "https://github.com/kongesque/line-cli/releases/download/v0.9.1/line-darwin-arm64.tar.gz"
+    sha256 "dd32917d3ff6dcc72b29f066790e3a1e772e276fbb1051191f168de1c6906cc5"
   end
 
   on_intel do
-    url "https://github.com/kongesque/line-cli/releases/download/v0.9.0/line-darwin-amd64.tar.gz"
-    sha256 "51d94dfaa812a214caf86ffff94fdf97bc0aac1bb4f067ff7a882cda29ba0f5e"
+    url "https://github.com/kongesque/line-cli/releases/download/v0.9.1/line-darwin-amd64.tar.gz"
+    sha256 "4390264265caf00ce9eff32bbf3c4d265ebbb8ea798744cd4e765833cf85daba"
   end
 
   livecheck do
